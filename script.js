@@ -87,7 +87,12 @@
     "See selected work": "Voir une sélection",
     "Available after 3 months’ notice": "Disponible après 3 mois de préavis",
     "Currently": "Actuellement",
+    "Most recently": "Dernière expérience",
     "Backend Engineer": "Ingénieur backend",
+    "AI & Backend Engineer": "Ingénieur IA et backend",
+    "Python · Node.js · PostgreSQL": "Python · Node.js · PostgreSQL",
+    "Python · RAG · LLM agents": "Python · RAG · agents LLM",
+    "REST APIs · PostgreSQL · observability": "API REST · PostgreSQL · observabilité",
     "APIs · PostgreSQL · AWS": "API · PostgreSQL · AWS",
     "REST APIs · TypeScript · Python": "API REST · TypeScript · Python",
     "Core": "Stack",
@@ -105,7 +110,7 @@
     "A decade of shipping, mostly close to the data.": "Une décennie à livrer, souvent au plus près de la donnée.",
     "Full-Stack Developer": "Développeur full-stack",
     "Full-Stack & Mobile Developer": "Développeur full-stack et mobile",
-    "2023 — Present": "2023 — Aujourd’hui",
+    "2023 — 2026": "2023 — 2026",
     "Internal APIs and security services, with encryption, RBAC, and data-integrity requirements.":
       "API internes et services de sécurité, avec chiffrement, RBAC et exigences d’intégrité des données.",
     "RAG and vectorisation workflows for AI-assisted threat investigation.":
@@ -118,8 +123,8 @@
       "Architecture backend, API et microservices avec Node.js, React et PostgreSQL.",
     "Blockchain data certification with Solidity/Web3; Stripe billing; AWS and GitLab CI/CD.":
       "Certification de données blockchain avec Solidity/Web3 ; facturation Stripe ; AWS et GitLab CI/CD.",
-    "Android app in Java on a Node.js REST API and SQL database.":
-      "Application Android en Java sur une API REST Node.js et une base SQL.",
+    "Android app in Java connected to a REST API and SQL database.":
+      "Application Android en Java connectée à une API REST et à une base de données SQL.",
     "RFID/NFC architecture and a smart-contract proof of concept for rail freight.":
       "Architecture RFID/NFC et proof of concept de smart contract pour le fret ferroviaire.",
     "03 / Skills": "03 / Compétences",
@@ -139,15 +144,14 @@
     "Application security": "Sécurité applicative",
     "04 / Selected work": "04 / Réalisations",
     "Three problems worth talking about.": "Trois problèmes qui valent la peine d’être racontés.",
-    "BNP PARIBAS · 2024–NOW": "BNP PARIBAS · DEPUIS 2024",
-    "Threat investigation, augmented": "Investigation des menaces, augmentée",
-    "RAG and vectorisation over internal documentation to help investigators trace the origin of threats across three security levels.":
-      "RAG et vectorisation sur la documentation interne pour aider les enquêteurs à retracer l’origine des menaces sur trois niveaux de sécurité.",
-    "Vector search": "Recherche vectorielle",
-    "DIGISTRE · 2020–2022": "DIGISTRE · 2020–2022",
-    "Blockchain-backed certification": "Certification adossée à la blockchain",
-    "Solidity and Web3 certification for subscription and payment workflows, with Stripe billing and PostgreSQL behind it.":
-      "Certification Solidity et Web3 pour les workflows d’abonnement et de paiement, avec facturation Stripe et PostgreSQL derrière.",
+    "BNP Paribas · 2023–2026": "BNP Paribas · 2023–2026",
+    "Python backend, RAG, and agent tooling": "Backend Python, RAG et outillage d’agents",
+    "Python backend services and REST APIs backed by PostgreSQL, with RAG/LLM workflows, agent tooling, observability, and role-based access control.":
+      "Services backend Python et API REST adossés à PostgreSQL, avec workflows RAG/LLM, outillage d’agents, observabilité et contrôle d’accès basé sur les rôles.",
+    "Digistre · 2019–2022": "Digistre · 2019–2022",
+    "SaaS platform architecture and billing workflows": "Architecture de plateforme SaaS et workflows de facturation",
+    "End-to-end application architecture for a SaaS platform, including data models, APIs, and Stripe billing workflows.":
+      "Architecture applicative de bout en bout pour une plateforme SaaS, incluant modèles de données, API et workflows de facturation Stripe.",
     "WWOOF · 2022–2023": "WWOOF · 2022–2023",
     "One platform, many countries": "Une plateforme, plusieurs pays",
     "Consolidated country sites into a single multilingual platform, migrating data with format conversion and cross-entity mapping.":
@@ -168,8 +172,8 @@
     "Email copied": "E-mail copié",
     "Built with vanilla HTML, CSS, and JavaScript. No trackers.":
       "Conçu avec HTML, CSS et JavaScript. Sans traqueurs.",
-    "Backend engineer · Paris → Vancouver Island":
-      "Ingénieur backend · Paris → Vancouver Island",
+    "AI & Backend Engineer · Paris → Vancouver Island":
+      "Ingénieur IA et backend · Paris → Vancouver Island",
     "Eight years building Node.js APIs and the PostgreSQL-backed services behind them, with role-based access control, RAG/LLM workflows, and AWS/DevOps delivery. TypeScript and Python, Git-based CI/CD, and cloud infrastructure. Currently a backend engineer in banking.":
       "Huit ans à développer des API Node.js et les services adossés à PostgreSQL qui les accompagnent, avec contrôle d’accès basé sur les rôles, workflows RAG/LLM et livraison AWS/DevOps. TypeScript et Python, CI/CD basé sur Git et infrastructure cloud. Actuellement ingénieur backend dans la banque.",
     "Node.js · PostgreSQL · APIs": "Node.js · PostgreSQL · API",
@@ -179,43 +183,40 @@
       "Je développe des API Node.js et les services adossés à PostgreSQL qui les accompagnent. Je tiens à des systèmes qui doivent rester corrects : des API sous charge, des migrations qui ne peuvent pas perdre une ligne, et des workflows qui doivent être explicables aux personnes qui les auditent. Mon travail actuel dans la banque ajoute à cette base le contrôle d’accès basé sur les rôles, des workflows RAG/LLM et une CI/CD basée sur Git.",
     "Building Node.js/TypeScript APIs backed by PostgreSQL, with role-based access control, RAG/LLM workflows, and AWS/Git CI/CD.":
       "Développement d’API Node.js/TypeScript adossées à PostgreSQL, avec contrôle d’accès basé sur les rôles, workflows RAG/LLM et CI/CD AWS/Git.",
-    "Build and maintain Node.js/TypeScript APIs for internal teams, backed by PostgreSQL data models and clear API contracts.":
-      "Conception et maintenance d’API Node.js/TypeScript pour les équipes internes, adossées à des modèles de données PostgreSQL et à des contrats d’API explicites.",
+    "Build and maintain Python backend services and REST APIs for internal systems, backed by PostgreSQL data models and clear API contracts.":
+      "Conception et maintenance de services backend Python et d’API REST pour les systèmes internes, adossés à des modèles de données PostgreSQL et à des contrats d’API explicites.",
     "Enforce security, compliance, and data-integrity requirements through encryption and role-based access control for clustered access.":
       "Application des exigences de sécurité, de conformité et d’intégrité des données via le chiffrement et le contrôle d’accès basé sur les rôles pour les accès clusterisés.",
-    "Contribute to RAG/LLM-assisted threat investigation workflows over internal documentation, using vectorisation to trace the origins of threats.":
-      "Contribution à des workflows d’investigation assistés par RAG/LLM sur la documentation interne, avec vectorisation pour retracer l’origine des menaces.",
+    "Contribute to a multi-agent LLM platform over internal document bases, using RAG workflows and agent tooling with source attribution and response-quality checks.":
+      "Contribution à une plateforme LLM multi-agents sur des bases documentaires internes, avec workflows RAG et outillage d’agents, attribution des sources et contrôles de qualité des réponses.",
     "Collaborate with DevOps on AWS deployment workflows and Git-based CI/CD pipelines to improve service performance and release reliability.":
       "Collaboration avec le DevOps sur les déploiements AWS et les pipelines CI/CD basés sur Git pour améliorer la performance et la fiabilité des releases.",
-    "Investigate cross-service incidents and access issues across three security levels, using logs to resolve production problems.":
-      "Investigation d’incidents multi-services et de problèmes d’accès sur trois niveaux de sécurité, avec analyse des logs pour résoudre les incidents de production.",
+    "Instrument services with end-to-end tracing and observability, using logs, traces, and metrics to diagnose production issues across distributed systems.":
+      "Instrumentation des services avec traçabilité de bout en bout et observabilité, en exploitant les logs, traces et métriques pour diagnostiquer les incidents de production dans des systèmes distribués.",
     "Node.js, PostgreSQL, APIs first.": "Node.js, PostgreSQL et les API d’abord.",
     "Node.js & APIs": "Node.js et API",
     "Role-based access control": "Contrôle d’accès basé sur les rôles",
     "Node.js APIs, PostgreSQL, and RAG/LLM": "API Node.js, PostgreSQL et RAG/LLM",
     "Node.js/TypeScript APIs backed by PostgreSQL, with role-based access control and RAG/LLM workflows for threat investigation.":
       "API Node.js/TypeScript adossées à PostgreSQL, avec contrôle d’accès basé sur les rôles et workflows RAG/LLM pour l’investigation des menaces.",
-    "Eight years building backend services in Python and Node.js, with PostgreSQL, REST APIs, AWS, Docker, and data pipelines. Recent work includes RAG/LLM threat detection, role-based access control, and Git-based CI/CD. I adapt the emphasis to backend, data, cloud, or full-stack roles.":
-      "Huit ans à construire des services backend en Python et Node.js, avec PostgreSQL, API REST, AWS, Docker et des pipelines de données. Mon travail récent inclut la détection de menaces avec RAG/LLM, le contrôle d’accès basé sur les rôles et une CI/CD basée sur Git. J’adapte l’accent selon les rôles backend, data, cloud ou full-stack.",
-    "REST APIs · AWS · data pipelines": "API REST · AWS · pipelines de données",
-    "Backend, data, and cloud across Python and Node.js.":
-      "Backend, data et cloud avec Python et Node.js.",
-    "I build backend services in Python and Node.js and the PostgreSQL-backed systems behind them. I care about APIs under load, migrations that cannot lose a row, and workflows that need to be explainable to the people auditing them. My current banking work adds role-based access control, RAG/LLM threat detection, and Git-based CI/CD to that foundation.":
-      "Je construis des services backend en Python et Node.js et les systèmes adossés à PostgreSQL qui les accompagnent. Je tiens à des API sous charge, des migrations qui ne peuvent pas perdre une ligne, et des workflows explicables aux personnes qui les auditent. Mon travail actuel dans la banque y ajoute le contrôle d’accès basé sur les rôles, la détection de menaces RAG/LLM et une CI/CD basée sur Git.",
-    "I like small teams, clear interfaces, and leaving a codebase easier to test than I found it. I’m currently relocating from Paris to Vancouver Island and looking for a backend, data, or platform team with a real systems problem. The stack emphasis is adaptable: Python, Node.js, data engineering, cloud, or full-stack.":
-      "J’aime les petites équipes, les interfaces claires, et laisser un code plus facile à tester que je ne l’ai trouvé. Je m’installe actuellement de Paris à Vancouver Island et je cherche une équipe backend, data ou plateforme avec un vrai problème système. L’accent technologique est adaptable : Python, Node.js, data engineering, cloud ou full-stack.",
-    "Building Python/Node.js backend services with PostgreSQL, APIs, AWS, data pipelines, and Git CI/CD.":
-      "Développement de services backend Python/Node.js avec PostgreSQL, API, AWS, pipelines de données et CI/CD Git.",
-    "Contribute to Python-based RAG/LLM-assisted threat detection and investigation workflows over internal documentation, using vectorisation to trace the origins of threats.":
-      "Contribution à des workflows Python de détection et d’investigation des menaces assistés par RAG/LLM sur la documentation interne, avec vectorisation pour retracer l’origine des menaces.",
-    "Stack: Python · Node.js/TypeScript · PostgreSQL · AWS · RAG/LLM · RBAC · Git CI/CD":
-      "Stack : Python · Node.js/TypeScript · PostgreSQL · AWS · RAG/LLM · RBAC · CI/CD Git",
+    "Eight years building backend services in Python and Node.js, with PostgreSQL, REST APIs, AWS, Docker, and data pipelines. Recent work includes RAG/LLM workflows, agent tooling, role-based access control, observability, and Git-based CI/CD. I adapt the emphasis to AI, backend, data, cloud, or full-stack roles.":
+      "Huit ans à construire des services backend en Python et Node.js, avec PostgreSQL, API REST, AWS, Docker et des pipelines de données. Mon travail récent inclut des workflows RAG/LLM, de l’outillage d’agents, le contrôle d’accès basé sur les rôles, l’observabilité et une CI/CD basée sur Git. J’adapte l’accent selon les rôles IA, backend, data, cloud ou full-stack.",
+    "Backend, AI, and data across Python and Node.js.":
+      "Backend, IA et data avec Python et Node.js.",
+    "I build backend services in Python and Node.js and the PostgreSQL-backed systems behind them. I care about APIs under load, migrations that cannot lose a row, and workflows that need to be explainable to the people auditing them. My recent banking work adds role-based access control, RAG/LLM agent tooling, observability, and Git-based CI/CD to that foundation.":
+      "Je construis des services backend en Python et Node.js et les systèmes adossés à PostgreSQL qui les accompagnent. Je tiens à des API sous charge, des migrations qui ne peuvent pas perdre une ligne, et des workflows explicables aux personnes qui les auditent. Mon travail récent dans la banque y ajoute le contrôle d’accès basé sur les rôles, de l’outillage RAG/LLM et agents, de l’observabilité et une CI/CD basée sur Git.",
+    "I like small teams, clear interfaces, and leaving a codebase easier to test than I found it. I’m currently relocating from Paris to Vancouver Island and looking for an AI, backend, data, or platform team with a real systems problem. The stack emphasis is adaptable: Python, RAG/LLM, Node.js, data engineering, cloud, or full-stack.":
+      "J’aime les petites équipes, les interfaces claires, et laisser un code plus facile à tester que je ne l’ai trouvé. Je m’installe actuellement de Paris à Vancouver Island et je cherche une équipe IA, backend, data ou plateforme avec un vrai problème système. L’accent technologique est adaptable : Python, RAG/LLM, Node.js, data engineering, cloud ou full-stack.",
+    "Building Python/Node.js backend services, RAG/LLM workflows, and agent tooling with PostgreSQL, APIs, AWS, and Git CI/CD.":
+      "Développement de services backend Python/Node.js, de workflows RAG/LLM et d’outillage d’agents avec PostgreSQL, API, AWS et CI/CD Git.",
+    "Python · REST APIs · RAG · LLM agents · PostgreSQL · AWS · observability · RBAC · Git CI/CD":
+      "Python · API REST · RAG · agents LLM · PostgreSQL · AWS · observabilité · RBAC · CI/CD Git",
     "Implemented API endpoints and unit tests.":
       "Implémentation d’endpoints API et de tests unitaires.",
     "Built map-saving, multilingual management, and messaging/meeting workflows.":
       "Développement de fonctionnalités de sauvegarde de cartes, de gestion multilingue et de workflows de messagerie et de réunions.",
-    "Stack: Node.js · React · PostgreSQL/SQL · REST APIs · data migration":
-      "Stack : Node.js · React · PostgreSQL/SQL · API REST · migration de données",
+    "Python · SQL · REST APIs · data migration · unit tests":
+      "Python · SQL · API REST · migration de données · tests unitaires",
     "Designed the architecture end-to-end with the Product Owner, including data models, controllers, and APIs.":
       "Conception de l’architecture de bout en bout avec le Product Owner, incluant les modèles de données, les contrôleurs et les API.",
     "Led a small front-end/back-end team delivering a microservices application with Node.js, React, and PostgreSQL.":
@@ -226,79 +227,78 @@
       "Maintenance de l’infrastructure AWS et de l’automatisation CI/CD GitLab.",
     "Stack: Node.js · React · PostgreSQL · microservices · AWS · GitLab CI/CD":
       "Stack : Node.js · React · PostgreSQL · microservices · AWS · CI/CD GitLab",
-    "Stack: Java · Android · Node.js REST API · SQL · React · PostgreSQL":
-      "Stack : Java · Android · API REST Node.js · SQL · React · PostgreSQL",
+    "Java · Android · REST API · SQL · PostgreSQL · RFID/NFC · blockchain":
+      "Java · Android · API REST · SQL · PostgreSQL · RFID/NFC · blockchain",
     "Python & Backend": "Python et backend",
     "Distributed & Messaging": "Systèmes distribués et messagerie",
     "Data pipelines / ETL": "Pipelines de données / ETL",
     "Distributed systems": "Systèmes distribués",
     "Event-driven / messaging (transferable)": "Événementiel / messagerie (transférable)",
-    "Threat detection": "Détection de menaces",
-    "Python, Node.js, PostgreSQL, and RAG/LLM": "Python, Node.js, PostgreSQL et RAG/LLM",
-    "Python and Node.js/TypeScript services backed by PostgreSQL, with role-based access control and RAG/LLM workflows for threat detection and investigation.":
-      "Services Python et Node.js/TypeScript adossés à PostgreSQL, avec contrôle d’accès basé sur les rôles et workflows RAG/LLM pour la détection et l’investigation des menaces.",
+    "LLM agents": "agents LLM",
+    "Agent tooling": "Outillage d’agents",
+    "Observability": "Observabilité",
     "Stack:": "Stack :",
   };
 
   const LOC = {
     en: {
       ca: {
-        eyebrow: "Backend engineer · Paris → Vancouver Island",
+        eyebrow: "AI & Backend Engineer · Paris → Vancouver Island",
         available: "Available after 3 months’ notice",
         relocate: "Relocating to Vancouver Island, BC",
         hybrid: "Open to hybrid Vancouver roles",
         base: "Paris → Vancouver Island",
         aboutP2:
-          "I like small teams, clear interfaces, and leaving a codebase easier to test than I found it. I’m relocating from Paris to Vancouver Island and looking for a backend, data, or platform team with a real systems problem. The stack emphasis is adaptable: Python, Node.js, data engineering, cloud, or full-stack.",
+          "I like small teams, clear interfaces, and leaving a codebase easier to test than I found it. I’m relocating from Paris to Vancouver Island and looking for an AI, backend, data, or platform team with a real systems problem. The stack emphasis is adaptable: Python, RAG/LLM, Node.js, data engineering, cloud, or full-stack.",
         asideSecond: "Relocating to Vancouver Island, BC.",
         asideThird: "Open to hybrid roles in Vancouver (2–3 remote days).",
         contactLede:
-          "I’m relocating to Vancouver Island and available after three months’ notice. If you’re hiring for backend, API, platform, or data work — or just want to compare notes — my inbox is open.",
+          "I’m relocating to Vancouver Island and available after three months’ notice. If you’re hiring for AI, backend, API, platform, or data work — or just want to compare notes — my inbox is open.",
         availability:
           "Relocating to Vancouver Island, BC · available after 3 months’ notice",
       },
       fr: {
-        eyebrow: "Backend engineer · Paris, France",
+        eyebrow: "AI & Backend Engineer · Paris, France",
         available: "Available after 3 months’ notice",
         paris: "Living in Paris, France",
         base: "Paris, France",
         aboutP2:
-          "I like small teams, clear interfaces, and leaving a codebase easier to test than I found it. I’m based in Paris and looking for a backend, data, or platform team with a real systems problem. The stack emphasis is adaptable: Python, Node.js, data engineering, cloud, or full-stack.",
+          "I like small teams, clear interfaces, and leaving a codebase easier to test than I found it. I’m based in Paris and looking for an AI, backend, data, or platform team with a real systems problem. The stack emphasis is adaptable: Python, RAG/LLM, Node.js, data engineering, cloud, or full-stack.",
         asideSecond: "Based in Paris, France.",
         asideThird: "",
         contactLede:
-          "I’m based in Paris and available after three months’ notice. If you’re hiring for backend, API, platform, or data work — or just want to compare notes — my inbox is open.",
+          "I’m based in Paris and available after three months’ notice. If you’re hiring for AI, backend, API, platform, or data work — or just want to compare notes — my inbox is open.",
         availability:
           "Based in Paris, France · available after 3 months’ notice",
       },
     },
     fr: {
       ca: {
-        eyebrow: "Ingénieur backend · Paris → Vancouver Island",
+        eyebrow: "Ingénieur IA et backend · Paris → Vancouver Island",
         available: "Disponible après 3 mois de préavis",
         relocate: "Installation à Vancouver Island, C.-B.",
         hybrid: "Ouvert aux postes hybrides à Vancouver",
         base: "Paris → Vancouver Island",
         aboutP2:
-          "J’aime les petites équipes, les interfaces claires, et laisser un code plus facile à tester que je ne l’ai trouvé. Je m’installe de Paris à Vancouver Island et je cherche une équipe backend, data ou plateforme avec un vrai problème système. L’accent technologique est adaptable : Python, Node.js, data engineering, cloud ou full-stack.",
+          "J’aime les petites équipes, les interfaces claires, et laisser un code plus facile à tester que je ne l’ai trouvé. Je m’installe de Paris à Vancouver Island et je cherche une équipe IA, backend, data ou plateforme avec un vrai problème système. L’accent technologique est adaptable : Python, RAG/LLM, Node.js, data engineering, cloud ou full-stack.",
         asideSecond: "Installation à Vancouver Island, C.-B.",
         asideThird: "Ouvert aux postes hybrides à Vancouver (2–3 jours à distance).",
         contactLede:
-          "Je m’installe à Vancouver Island et je suis disponible après trois mois de préavis. Si vous recrutez pour du backend, des API, de la plateforme ou de la data — ou si vous voulez simplement échanger — ma boîte est ouverte.",
+          "Je m’installe à Vancouver Island et je suis disponible après trois mois de préavis. Si vous recrutez pour de l’IA, du backend, des API, de la plateforme ou de la data — ou si vous voulez simplement échanger — ma boîte est ouverte.",
         availability:
           "Installation à Vancouver Island, C.-B. · disponible après 3 mois de préavis",
       },
       fr: {
-        eyebrow: "Ingénieur backend · Paris, France",
+        eyebrow: "Ingénieur IA et backend · Paris, France",
         available: "Disponible après 3 mois de préavis",
         paris: "Basé à Paris, France",
         base: "Paris, France",
         aboutP2:
-          "J’aime les petites équipes, les interfaces claires, et laisser un code plus facile à tester que je ne l’ai trouvé. Je suis basé à Paris et je cherche une équipe backend, data ou plateforme avec un vrai problème système. L’accent technologique est adaptable : Python, Node.js, data engineering, cloud ou full-stack.",
+          "J’aime les petites équipes, les interfaces claires, et laisser un code plus facile à tester que je ne l’ai trouvé. Je suis basé à Paris et je cherche une équipe IA, backend, data ou plateforme avec un vrai problème système. L’accent technologique est adaptable : Python, RAG/LLM, Node.js, data engineering, cloud ou full-stack.",
         asideSecond: "Basé à Paris, France.",
         asideThird: "",
         contactLede:
-          "Je suis basé à Paris et je suis disponible après trois mois de préavis. Si vous recrutez pour du backend, des API, de la plateforme ou de la data — ou si vous voulez simplement échanger — ma boîte est ouverte.",
+          "Je suis basé à Paris et je suis disponible après trois mois de préavis. Si vous recrutez pour de l’IA, du backend, des API, de la plateforme ou de la data — ou si vous voulez simplement échanger — ma boîte est ouverte.",
         availability:
           "Basé à Paris, France · disponible après 3 mois de préavis",
       },
@@ -308,14 +308,14 @@
 
   const META = {
     en: {
-      title: "Thibaut Fontaine — Backend Engineer | Python, Node.js, PostgreSQL, AWS",
+      title: "Thibaut Fontaine — AI & Backend Engineer | Python, RAG, PostgreSQL, AWS",
       description:
-        "Backend engineer across Python, Node.js, PostgreSQL, APIs, AWS, Docker, data pipelines, and React. Current work includes RAG/LLM threat detection.",
+        "AI and backend engineer working across Python, Node.js, PostgreSQL, REST APIs, AWS, Docker, data pipelines, and RAG/LLM agent tooling.",
     },
     fr: {
-      title: "Thibaut Fontaine — Ingénieur backend | Python, Node.js, PostgreSQL, AWS",
+      title: "Thibaut Fontaine — Ingénieur IA et backend | Python, RAG, PostgreSQL, AWS",
       description:
-        "Ingénieur backend : Python, Node.js, PostgreSQL, API, AWS, Docker, pipelines de données et React. Travail actuel incluant la détection de menaces par RAG/LLM.",
+        "Ingénieur IA et backend : Python, Node.js, PostgreSQL, API REST, AWS, Docker, pipelines de données et outillage RAG/LLM et agents.",
     },
   };
 
